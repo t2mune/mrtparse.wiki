@@ -19,7 +19,7 @@ latest-update.gz-20140811-034646
 latest-update.gz-20140811-034648
 ```
 
-## How to output the data for the interval of the specified seconds from the specified start time to the specified end time.
+## How to output the data from the specified start time to the specified end time.
 ### USAGE
 ```
 $ slice.py -s 'START_TIME' -e 'END_TIME' -f <path to the file>
