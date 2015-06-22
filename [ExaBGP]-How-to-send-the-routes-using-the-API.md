@@ -1,8 +1,8 @@
 You can send the routes using the ExaBGP API.
 ## USAGE
 Using examples/mrt2exabgp.py, you can convert to ExaBGP API format  
-Optional arugments is here:  
--A: convert to ExaBGP API format
+**Optional arugments is here:**  
+**-A:** convert to ExaBGP API format
 ## EXAMPLE
 Create ExaBGP configuration: `vim /etc/exabgp_api.conf`  
 Example here (please fix this configuration to your network):
