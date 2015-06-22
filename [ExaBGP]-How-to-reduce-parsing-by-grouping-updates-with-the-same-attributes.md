@@ -1,8 +1,9 @@
-You can reduce parsing by grouping updates with the same attributes using mrt2exabgp.py.
+You can reduce parsing by grouping updates with the same attributes.
 ## USAGE
-Optional arugments is here:  
--G: convert to ExaBGP API format (grouping with the same attributes)    
--G [NUM]: convert to ExaBGP API format (grouping with the same attributes by specifying a route unit)
+Using examples/mrt2exabgp.py, you can convert to ExaBGP API format (grouping with the same attributes) .  
+**Optional arugments is here:**  
+**-G:** convert to ExaBGP API format (grouping with the same attributes)    
+**-G [NUM]:** convert to ExaBGP API format (grouping with the same attributes by specifying a route unit)
 ## EXAMPLE
 Create ExaBGP configuration: `vim /etc/exabgp_grouping_api.conf`  
 Example here (please fix this configuration to your network):
